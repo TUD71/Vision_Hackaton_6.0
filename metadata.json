@@ -1,0 +1,6 @@
+{
+  "name": "Vision",
+  "description": "A React Native (Expo) accessibility app that helps blind users navigate using AI scene description.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
